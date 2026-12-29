@@ -3,7 +3,7 @@
 
 ## Project Overview
 
-The Wearable Proximity Awareness Hat (WPAH) is an assistive technology project designed to improve spatial awareness and obstacle detection for individuals with visual impairments.
+The Wearable Proximity Awareness Hat (WPAH) is an assistive technology system designed to improve spatial awareness and obstacle detection for individuals with visual impairments.
 
 The system uses Time-of-Flight (ToF) distance sensors to detect nearby objects and communicates obstacle proximity through vibration-based haptic feedback. The design focuses on detecting obstacles at head and upper-body level, complementing traditional mobility aids.
 
@@ -33,7 +33,7 @@ The repository is organized into the following directories and files:
 
 ## System Architecture
 
-The proposed system consists of four primary subsystems:
+The system consists of four primary subsystems:
 
 1. **Sensing:** VL53L1X ToF sensors measure the distance of nearby objects.
 2. **Processing:** An ESP32 microcontroller collects sensor data and determines obstacle proximity.
@@ -72,7 +72,7 @@ The embedded system was designed around continuous sensor measurement and motor 
 
 ### Single-Sensor Prototype Implementation
 
-A single-sensor prototype was developed to test distance measurement and vibration motor activation using the ESP32 and VL53L1X sensor.
+A single-sensor prototype was developed to evaluate distance measurement and vibration motor activation using the ESP32 and VL53L1X sensor.
 
 The prototype:
 
@@ -95,7 +95,7 @@ The prototype follows a continuous measurement and feedback process:
 
 ## Engineering Considerations
 
-Several engineering challenges and design considerations were identified during the project:
+Several engineering challenges and design considerations were addressed throughout the project:
 
 - Managing communication between multiple ToF sensors sharing the same default I2C address.
 - Maintaining stable voltage levels across sensors, microcontroller, and motors.
@@ -110,19 +110,19 @@ The project development and testing approach included:
 
 - Individual component testing.
 - Single-sensor integration with the ESP32.
-- Multi-sensor integration planning.
+- Multi-sensor system design and integration considerations.
 - Vibration motor control testing.
-- Power system integration planning.
-- Sensor calibration and reliability testing considerations.
+- Power system design considerations.
+- Sensor calibration and reliability considerations.
 - Mechanical integration into the wearable platform.
 
 The included source code documents the single-sensor prototype, demonstrating distance measurement, threshold-based motor activation, and sensor timeout handling.
 
-The full multi-sensor system architecture is documented separately from the single-sensor prototype implementation.
+The complete multi-sensor system design is documented separately from the single-sensor prototype implementation.
 
 ## Future Development
 
-Potential development areas include:
+Potential areas for further development include:
 
 - Multi-sensor integration and calibration.
 - Direction-specific vibration feedback.
@@ -133,9 +133,9 @@ Potential development areas include:
 
 ## Project Visual Documentation
 
-The repository includes conceptual design sketches, system circuit schematics, and PCB design documentation illustrating the proposed hardware architecture and wearable system layout.
+The repository includes conceptual design sketches, system circuit schematics, and PCB design documentation illustrating the hardware architecture, circuit design, PCB layout, and wearable system configuration.
 
-These visuals document the collaborative design process and hardware development approach.
+These visuals document the team's collaborative design process and hardware development work.
 
 ## Project Team
 
@@ -148,8 +148,8 @@ These visuals document the collaborative design process and hardware development
 
 **Project Advisor:** Dr. Kamal Ali
 
-This project was completed as a collaborative engineering effort. The repository documents the team's project design, hardware architecture, and single-sensor prototype development.
+This project was completed as a collaborative engineering effort. The repository documents the team's system design, hardware architecture, circuit documentation, and single-sensor prototype development.
 
 ---
 
-**Project Area:** Computer Engineering | Embedded Systems | Hardware Design | Assistive Technology
+**Project Area:** Computer Engineering | Electronics Design | Embedded Hardware | Assistive Technology
