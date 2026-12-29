@@ -9,6 +9,19 @@ The system uses Time-of-Flight (ToF) distance sensors to detect nearby objects a
 
 This project was developed as part of a collaborative Senior Design engineering project at Jackson State University.
 
+## Repository Contents
+
+The repository is organized into the following directories and files:
+
+| Directory/File | Description |
+|---|---|
+| `hardware/` | Hardware component documentation and design files. |
+| `hardware/components.md` | Hardware component descriptions and prototype connections. |
+| `hardware/schematics/` | System circuit schematic and PCB design layout. |
+| `src/` | ESP32 prototype source code. |
+| `images/` | Conceptual design sketches and project visuals. |
+| `README.md` | Project overview and technical documentation. |
+
 ## Project Objectives
 
 - Detect obstacles approaching from the front, left, and right directions.
@@ -24,24 +37,24 @@ The proposed system consists of four primary subsystems:
 
 1. **Sensing:** VL53L1X ToF sensors measure the distance of nearby objects.
 2. **Processing:** An ESP32 microcontroller collects sensor data and determines obstacle proximity.
-3. **Haptic Feedback:** Coin vibration motors communicate obstacle detection through tactile alerts.
+3. **Haptic Feedback:** Coin vibration motors communicate obstacle proximity through tactile alerts.
 4. **Power Management:** A battery-powered supply and voltage regulation support the electronic components.
 
-The design incorporates three sensors on the hat for directional detection and an additional sensor on the walking stick.
+The overall design incorporates three sensors on the hat for directional detection and an additional sensor on the walking stick.
 
 ## Hardware Components
 
 | Component | Purpose |
 |---|---|
-| ESP32 | Embedded system processing and control |
-| VL53L1X ToF Sensors | Distance and obstacle detection |
-| TCA9548A I2C Multiplexer | Enables communication with multiple sensors |
-| ULN2003 Driver | Controls vibration motor loads |
-| Coin Vibration Motors | Provides tactile feedback |
-| MT3608 DC-DC Converter | Voltage boosting and regulation |
-| AA Battery Pack | Portable power source |
-| Bucket Hat | Wearable sensor platform |
-| Walking Stick | Complementary ground-level obstacle detection |
+| ESP32 Development Board | Embedded system processing and control. |
+| VL53L1X ToF Sensors | Distance measurement and obstacle detection. |
+| TCA9548A I2C Multiplexer | Enables communication with multiple sensors sharing the same default I2C address. |
+| ULN2003 Driver | Provides a driver interface for controlling vibration motor loads. |
+| Coin Vibration Motors | Provide tactile feedback. |
+| MT3608 DC-DC Converter | Boosts input voltage for the system power supply. |
+| AA Battery Pack | Provides portable power. |
+| Bucket Hat | Wearable sensor mounting platform. |
+| Walking Stick | Complementary ground-level obstacle detection platform. |
 
 ## Software & Communication
 
@@ -57,9 +70,9 @@ The embedded system was designed around continuous sensor measurement and motor 
 - Distance threshold detection
 - Sensor timeout handling
 
-### Prototype Implementation
+### Single-Sensor Prototype Implementation
 
-A single-sensor prototype was developed to test distance measurement and vibration motor activation.
+A single-sensor prototype was developed to test distance measurement and vibration motor activation using the ESP32 and VL53L1X sensor.
 
 The prototype:
 
@@ -76,13 +89,13 @@ The prototype follows a continuous measurement and feedback process:
 1. Initialize the ToF sensor and motor output.
 2. Read the measured object distance.
 3. Check for sensor timeouts.
-4. Compare the distance against the predefined threshold.
+4. Compare the measured distance against the predefined threshold.
 5. Activate or deactivate the vibration motor.
 6. Repeat the measurement cycle.
 
 ## Engineering Considerations
 
-Several engineering challenges and design considerations were identified:
+Several engineering challenges and design considerations were identified during the project:
 
 - Managing communication between multiple ToF sensors sharing the same default I2C address.
 - Maintaining stable voltage levels across sensors, microcontroller, and motors.
@@ -91,19 +104,21 @@ Several engineering challenges and design considerations were identified:
 - Integrating electronic components into a compact wearable platform.
 - Maintaining portability while considering battery life and power consumption.
 
-## Testing & Development
+## Testing & Development Approach
 
-The project development plan included:
+The project development and testing approach included:
 
 - Individual component testing.
 - Single-sensor integration with the ESP32.
-- Multi-sensor integration.
+- Multi-sensor integration planning.
 - Vibration motor control testing.
-- Power system integration.
-- Sensor calibration and reliability testing.
+- Power system integration planning.
+- Sensor calibration and reliability testing considerations.
 - Mechanical integration into the wearable platform.
 
-The included prototype code demonstrates single-sensor distance measurement and threshold-based vibration motor control.
+The included source code documents the single-sensor prototype, demonstrating distance measurement, threshold-based motor activation, and sensor timeout handling.
+
+The full multi-sensor system architecture is documented separately from the single-sensor prototype implementation.
 
 ## Future Development
 
@@ -116,6 +131,12 @@ Potential development areas include:
 - Integration of the complementary walking stick.
 - Additional system testing and validation.
 
+## Project Visual Documentation
+
+The repository includes conceptual design sketches, system circuit schematics, and PCB design documentation illustrating the proposed hardware architecture and wearable system layout.
+
+These visuals document the collaborative design process and hardware development approach.
+
 ## Project Team
 
 **Senior Design Project I — Jackson State University**
@@ -127,8 +148,8 @@ Potential development areas include:
 
 **Project Advisor:** Dr. Kamal Ali
 
-This project was completed as a collaborative engineering effort. The repository documents the team's project design and prototype development.
+This project was completed as a collaborative engineering effort. The repository documents the team's project design, hardware architecture, and single-sensor prototype development.
 
 ---
 
-**Project Area:** Computer Engineering | Embedded Systems | Assistive Technology
+**Project Area:** Computer Engineering | Embedded Systems | Hardware Design | Assistive Technology
