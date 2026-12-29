@@ -5,7 +5,7 @@ This directory contains design sketches and visual documentation from the Wearab
 
 ## Conceptual Design Sketch
 
-Initial wearable design illustrating the proposed placement of the front, left, and right Time-of-Flight sensors, coin vibration motors, and PCB hardware on the hat.
+Initial wearable design illustrating the  placement of the front, left, and right Time-of-Flight sensors, coin vibration motors, and PCB hardware on the hat.
 
 
 <img width="458" height="287" alt="image" src="https://github.com/user-attachments/assets/30c72c67-53c5-4b24-b019-3be3b07100c9" />
